@@ -47,6 +47,10 @@ const blobstreamContract = getContract({
   }
 })
 
+const verifierAddress = await blobstreamContract.read.verifier({});
+
+
+
 while (true) {
   await new Promise(resolve => setTimeout(resolve, 1000));
   const latestBlock = await blobstreamContract.read.latestBlock({});
